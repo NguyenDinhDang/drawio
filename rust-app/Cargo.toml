@@ -1,0 +1,30 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/drawio-core",
+    "crates/drawio-app",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+
+[workspace.dependencies]
+roxmltree = "0.21"
+flate2 = "1.2"
+base64 = "0.23"
+percent-encoding = "2.3"
+resvg = "0.51"
+eframe = { version = "0.38", default-features = false, features = [
+    "accesskit",
+    "clipboard",
+    "default_fonts",
+    "glow",
+    "system_fonts",
+    "wayland",
+    "x11",
+] }
+egui = "0.38"
+rfd = "0.18"
+drawio-core = { path = "crates/drawio-core" }
